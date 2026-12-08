@@ -1,0 +1,99 @@
+{
+  "brand": {
+    "name": "Perfect Pitch Chimes",
+    "tagline": "Amish-Handcrafted, Musically Tuned Wind Chimes",
+    "subline": "Made in Shipshewana, Indiana · Lifetime Warranty · Free U.S. Shipping $100+",
+    "logo": "assets/logo.png",
+    "website": "https://perfectpitchchimes.com/"
+  },
+  "audioPreviews": [
+    {
+      "id": "bass84",
+      "title": "84\" Music of the Universe",
+      "subtitle": "Deep Cathedral Bass",
+      "file": "assets/audio/84in-giant-bass.mp3",
+      "productUrl": "https://perfectpitchchimes.com/collections/deep-tone-wind-chimes"
+    },
+    {
+      "id": "church65",
+      "title": "65\" Church Bell",
+      "subtitle": "Warm Resonant Bell Tone",
+      "file": "assets/audio/65in-church-bell.mp3",
+      "productUrl": "https://perfectpitchchimes.com/collections/large-extra-large-wind-chimes"
+    },
+    {
+      "id": "victory44",
+      "title": "44\" Victory Bells",
+      "subtitle": "Bright Melodic Porch Harmony",
+      "file": "assets/audio/44in-victory-bells.mp3",
+      "productUrl": "https://perfectpitchchimes.com/collections/all-windchimes"
+    }
+  ],
+  "links": [
+    {
+      "title": "Hear All 38+ Chimes — Interactive Sound Library",
+      "subtitle": "Play & compare real audio recordings side by side",
+      "url": "https://perfectpitchchimes.com/pages/wind-chime-sound-library",
+      "badge": "Start Here",
+      "featured": true,
+      "icon": "sound"
+    },
+    {
+      "title": "Shop Deep-Tone & Giant Bass Chimes (44\"–84\")",
+      "subtitle": "Cathedral-grade resonance engineered for decades outdoors",
+      "url": "https://perfectpitchchimes.com/collections/deep-tone-wind-chimes",
+      "badge": "Most Popular",
+      "featured": false,
+      "icon": "chime"
+    },
+    {
+      "title": "Custom Engraved Gift & Memorial Wind Chimes",
+      "subtitle": "Laser-engraved windsails for sympathy, weddings & retirements",
+      "url": "https://perfectpitchchimes.com/collections/personalized-engraved-wind-chimes",
+      "badge": "Custom",
+      "featured": false,
+      "icon": "gift"
+    },
+    {
+      "title": "Memorial & Sympathy Tribute Chimes",
+      "subtitle": "A lasting sound of remembrance that outlives flowers",
+      "url": "https://perfectpitchchimes.com/collections/memorial-tribute-wind-chimes",
+      "badge": "",
+      "featured": false,
+      "icon": "heart"
+    },
+    {
+      "title": "Watch: Giant Bass Wind Chime Buyer's Guide (44\"–84\")",
+      "subtitle": "Real outdoor sound test of 5 flagship Amish models on YouTube",
+      "url": "https://www.youtube.com/watch?v=hBm1Fv6mZYE",
+      "badge": "New Video",
+      "featured": false,
+      "icon": "video"
+    },
+    {
+      "title": "Handcrafted Wind Chimes Under $100",
+      "subtitle": "Amish quality & precision tuning at an accessible price",
+      "url": "https://perfectpitchchimes.com/collections/windchimes-under-100",
+      "badge": "",
+      "featured": false,
+      "icon": "tag"
+    },
+    {
+      "title": "Customer Porch & Garden Inspiration Gallery",
+      "subtitle": "See real customer installations & our Lifetime Warranty",
+      "url": "https://perfectpitchchimes.com/pages/wind-chime-inspiration-gallery",
+      "badge": "",
+      "featured": false,
+      "icon": "photo"
+    }
+  ],
+  "socials": [
+    { "name": "YouTube", "handle": "@perfectpitchchimes", "url": "https://www.youtube.com/@perfectpitchchimes", "key": "youtube" },
+    { "name": "TikTok", "handle": "@perfectpitchchimes", "url": "https://www.tiktok.com/@perfectpitchchimes", "key": "tiktok" },
+    { "name": "Instagram", "handle": "@perfectpitchchimes", "url": "https://www.instagram.com/perfectpitchchimes/", "key": "instagram" },
+    { "name": "Pinterest", "handle": "@perfectpitchchimes", "url": "https://www.pinterest.com/perfectpitchchimes/", "key": "pinterest" },
+    { "name": "Facebook", "handle": "Perfect Pitch Chimes", "url": "https://www.facebook.com/perfectpitchchimes", "key": "facebook" },
+    { "name": "X", "handle": "@AmishWindChimes", "url": "https://x.com/AmishWindChimes", "key": "x" },
+    { "name": "Bluesky", "handle": "@perfectpitchchimes.bsky.social", "url": "https://bsky.app/profile/perfectpitchchimes.bsky.social", "key": "bluesky" }
+  ]
+}
