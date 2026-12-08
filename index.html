@@ -2,52 +2,77 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Perfect Pitch Chimes — Links & Real Sound Previews</title>
-  <meta name="description" content="Amish-handcrafted, musically tuned Lambright Country Chimes made in Shipshewana, Indiana. Hear real audio samples and shop deep-tone wind chimes." />
-  <meta property="og:title" content="Perfect Pitch Chimes — Sound Library & Official Links" />
-  <meta property="og:description" content="Tap to hear real Amish-crafted wind chimes (44&quot;–84&quot;) and explore our interactive Sound Library." />
-  <meta property="og:image" content="assets/logo.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B1C30" />
+  <title>Perfect Pitch Chimes — Official Links & Real Chime Sounds</title>
+  <meta name="description" content="Amish-handcrafted, musically tuned Lambright Country Chimes made in Shipshewana, Indiana. Tap to hear real outdoor chimes and shop our Sound Library." />
+  <meta property="og:title" content="Perfect Pitch Chimes — Real Sound Previews & Official Links" />
+  <meta property="og:description" content="Tap to hear real Amish-crafted wind chimes (44&quot;–84&quot;), explore custom engraving, and follow our channels." />
+  <meta property="og:image" content="https://links.perfectpitchchimes.com/assets/img/hero-bg.jpg" />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
   <main class="shell">
-    <header class="hero">
-      <div class="logo-wrap">
-        <img id="brand-logo" src="assets/logo.png" alt="Perfect Pitch Chimes logo" width="96" height="96" />
+    <header class="hero-card">
+      <div class="hero-banner" id="hero-banner">
+        <button id="share-btn" class="share-btn" type="button" aria-label="Share this page">
+          <span class="ui-icon" style="--icon-url: url('assets/icons/ui-share-2.svg')"></span>
+          <span>Share</span>
+        </button>
       </div>
-      <h1 id="brand-name" class="brand-name">Perfect Pitch Chimes</h1>
-      <p id="brand-tagline" class="brand-tagline">Amish-Handcrafted, Musically Tuned Wind Chimes</p>
-      <p id="brand-subline" class="brand-subline">Made in Shipshewana, Indiana · Lifetime Warranty · Free U.S. Shipping $100+</p>
+
+      <div class="hero-content">
+        <div class="logo-ring">
+          <img id="brand-logo" src="assets/logo.png" alt="Perfect Pitch Chimes emblem" width="96" height="96" />
+        </div>
+
+        <h1 id="brand-name" class="brand-name">Perfect Pitch Chimes</h1>
+        <p id="brand-tagline" class="brand-tagline">Amish-Handcrafted, Musically Tuned Wind Chimes</p>
+
+        <div id="trust-chips" class="trust-chips" aria-label="Brand highlights"></div>
+
+        <nav id="top-socials" class="top-socials" aria-label="Official social media icons"></nav>
+      </div>
     </header>
 
-    <section class="audio-panel" aria-label="Real Wind Chime Sound Previews">
-      <div class="panel-header">
-        <span class="panel-title">Tap to Hear Real Chimes</span>
-        <span class="panel-hint">Unedited outdoor recordings</span>
+    <section class="studio-card" aria-label="Real Wind Chime Sound Previews">
+      <div class="studio-header">
+        <div class="studio-title-wrap">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span class="studio-title">Tap to Hear Real Chimes</span>
+        </div>
+        <span class="studio-hint">Unedited outdoor audio</span>
       </div>
       <div id="audio-list" class="audio-list"></div>
     </section>
 
-    <nav id="links-stack" class="links-stack" aria-label="Primary links"></nav>
+    <div id="spotlight-wrap" class="spotlight-wrap"></div>
 
-    <section class="socials-wrap" aria-label="Social Media Profiles">
-      <div class="socials-label">Follow Perfect Pitch Chimes</div>
-      <div id="socials-grid" class="socials-grid"></div>
+    <section id="feature-grid" class="feature-grid" aria-label="Featured collections"></section>
+
+    <nav id="links-stack" class="links-stack" aria-label="More official links"></nav>
+
+    <section class="follow-card" aria-label="Follow Perfect Pitch Chimes">
+      <div class="follow-header">Follow Our Channels</div>
+      <div id="socials-directory" class="socials-directory"></div>
     </section>
 
     <footer class="footer">
-      <p>
-        <a id="footer-store-link" href="https://perfectpitchchimes.com/" target="_blank" rel="noopener noreferrer">perfectpitchchimes.com</a>
-        · Handcrafted in Shipshewana, IN
-      </p>
+      <a id="footer-store-link" class="footer-store" href="https://perfectpitchchimes.com/" target="_blank" rel="noopener noreferrer">
+        perfectpitchchimes.com
+      </a>
+      <p class="footer-note">Amish-Handcrafted in Shipshewana, Indiana · Lambright Country Chimes</p>
     </footer>
   </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">Link copied to clipboard</div>
 
   <script src="app.js"></script>
 </body>
