@@ -45,7 +45,7 @@
     "title": "Explore Our Full Sound Library",
     "subtitle": "Hear and compare all 38+ chimes side by side",
     "url": "https://perfectpitchchimes.com/pages/wind-chime-sound-library",
-    "icon": "assets/custom-icons/sound-library.png"
+    "icon": "assets/img/thumb-sound-library.jpg"
   },
   "featureCards": [
     {
@@ -68,9 +68,9 @@
       "title": "Memorial & Sympathy Chimes",
       "subtitle": "Thoughtful engraved tributes built to last a lifetime",
       "url": "https://perfectpitchchimes.com/collections/memorial-tribute-wind-chimes",
-      "iconType": "custom",
-      "icon": "assets/custom-icons/memorial.png",
-      "accent": "emblem"
+      "iconType": "thumb",
+      "icon": "assets/img/thumb-memorial.jpg",
+      "accent": "photo"
     },
     {
       "title": "Giant Bass Sound Test (44\"–84\")",
@@ -84,9 +84,9 @@
       "title": "Handcrafted Chimes Under $100",
       "subtitle": "Amish-made quality and tuning for any porch or patio",
       "url": "https://perfectpitchchimes.com/collections/windchimes-under-100",
-      "iconType": "custom",
-      "icon": "assets/custom-icons/gifts-under-100.png",
-      "accent": "emblem"
+      "iconType": "thumb",
+      "icon": "assets/img/thumb-under100.jpg",
+      "accent": "photo"
     },
     {
       "title": "Customer Porch & Garden Gallery",
