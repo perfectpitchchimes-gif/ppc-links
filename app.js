@@ -64,7 +64,7 @@
       const shareUrl = window.location.origin + window.location.pathname;
       const shareData = {
         title: brand.name,
-        text: "Hear real Amish-handcrafted wind chimes from Perfect Pitch Chimes",
+        text: "Hear Amish-handcrafted wind chimes from Perfect Pitch Chimes",
         url: shareUrl
       };
       if (navigator.share) {
@@ -119,7 +119,7 @@
       trig.setAttribute("aria-label", `Play ${item.title} sound sample`);
       trig.innerHTML = `
         <span class="audio-thumb-wrap">
-          <img src="${item.thumb}" alt="" width="48" height="48" loading="lazy" />
+          <img src="${item.thumb}" alt="" width="54" height="54" loading="lazy" />
           <span class="play-badge" aria-hidden="true">▶</span>
         </span>
         <span class="audio-meta">
@@ -184,13 +184,10 @@
     a.rel = "noopener noreferrer";
     a.innerHTML = `
       <span class="spotlight-icon" aria-hidden="true">
-        <span class="ui-icon" style="--icon-url: url('${item.icon}')"></span>
+        <img src="${item.icon}" alt="" width="40" height="40" />
       </span>
       <span class="spotlight-body">
-        <span class="spotlight-top">
-          <span class="spotlight-title">${item.title}</span>
-          ${item.badge ? `<span class="spotlight-pill">${item.badge}</span>` : ""}
-        </span>
+        <div class="spotlight-title">${item.title}</div>
         <div class="spotlight-sub">${item.subtitle}</div>
       </span>
       <span class="spotlight-arrow" aria-hidden="true">→</span>
@@ -207,9 +204,9 @@
       a.href = decorateUrl(c.url, source);
       a.target = "_blank";
       a.rel = "noopener noreferrer";
+      const posStyle = c.position ? ` style="object-position: ${c.position};"` : "";
       a.innerHTML = `
-        <img src="${c.image}" alt="${c.title}" loading="lazy" />
-        ${c.badge ? `<span class="feature-badge">${c.badge}</span>` : ""}
+        <img src="${c.image}" alt="${c.title}" loading="lazy"${posStyle} />
         <div class="feature-caption">
           <div class="feature-title">${c.title}</div>
           <div class="feature-sub">${c.subtitle}</div>
@@ -231,20 +228,17 @@
 
       let visualInner = "";
       if (item.iconType === "brand") {
-        visualInner = `<img src="${item.icon}" alt="" width="22" height="22" />`;
+        visualInner = `<img src="${item.icon}" alt="" width="24" height="24" />`;
       } else if (item.iconType === "thumb") {
-        visualInner = `<img src="${item.icon}" alt="" width="44" height="44" loading="lazy" />`;
+        visualInner = `<img src="${item.icon}" alt="" width="48" height="48" loading="lazy" />`;
       } else {
-        visualInner = `<span class="ui-icon" style="--icon-url: url('${item.icon}')"></span>`;
+        visualInner = `<img src="${item.icon}" alt="" width="40" height="40" loading="lazy" />`;
       }
 
       a.innerHTML = `
-        <span class="link-visual accent-${item.accent || "copper"}" aria-hidden="true">${visualInner}</span>
+        <span class="link-visual accent-${item.accent || "emblem"}" aria-hidden="true">${visualInner}</span>
         <span class="link-body">
-          <span class="link-top">
-            <span class="link-title">${item.title}</span>
-            ${item.badge ? `<span class="link-badge">${item.badge}</span>` : ""}
-          </span>
+          <div class="link-title">${item.title}</div>
           <div class="link-sub">${item.subtitle}</div>
         </span>
         <span class="link-arrow" aria-hidden="true">→</span>
@@ -298,6 +292,9 @@
     document.getElementById("brand-logo").src = data.brand.logo;
     if (data.brand.heroBg) {
       document.getElementById("hero-banner").style.backgroundImage = `url('${data.brand.heroBg}')`;
+    }
+    if (data.audioSectionTitle) {
+      document.getElementById("audio-section-title").textContent = data.audioSectionTitle;
     }
 
     const chips = document.getElementById("trust-chips");

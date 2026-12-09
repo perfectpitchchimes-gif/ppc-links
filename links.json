@@ -11,88 +11,87 @@
     "heroBg": "assets/img/hero-bg.jpg",
     "website": "https://perfectpitchchimes.com/"
   },
+  "audioSectionTitle": "Tap to Hear Our Chimes",
   "audioPreviews": [
     {
-      "id": "bass84",
-      "title": "84\" Music of the Universe",
-      "subtitle": "Deep Cathedral Bass",
-      "thumb": "assets/img/thumb-84in.jpg",
-      "file": "assets/audio/84in-giant-bass.mp3",
-      "productUrl": "https://perfectpitchchimes.com/collections/deep-tone-wind-chimes"
+      "id": "biblical-victory44",
+      "series": "Biblical Bells",
+      "title": "Biblical Bells · 44\" Victory Bells",
+      "subtitle": "Beautiful Soft Tones",
+      "thumb": "assets/img/thumb-biblical.jpg",
+      "file": "assets/audio/biblical-44in-victory-bells.mp3",
+      "productUrl": "https://perfectpitchchimes.com/products/biblical-bells-series-wind-chimes"
     },
     {
-      "id": "church65",
-      "title": "65\" Church Bell",
-      "subtitle": "Warm Resonant Bell Tone",
-      "thumb": "assets/img/thumb-65in.jpg",
-      "file": "assets/audio/65in-church-bell.mp3",
-      "productUrl": "https://perfectpitchchimes.com/collections/large-extra-large-wind-chimes"
+      "id": "ozark-serenity48",
+      "series": "Ozark Echoes",
+      "title": "Ozark Echoes · 48\" Serenity",
+      "subtitle": "Our Favorite Sound",
+      "thumb": "assets/img/thumb-ozark.jpg",
+      "file": "assets/audio/ozark-48in-serenity.mp3",
+      "productUrl": "https://perfectpitchchimes.com/products/ozark-echoes-wind-chimes"
     },
     {
-      "id": "victory44",
-      "title": "44\" Victory Bells",
-      "subtitle": "Bright Melodic Porch Harmony",
-      "thumb": "assets/img/thumb-44in.jpg",
-      "file": "assets/audio/44in-victory-bells.mp3",
-      "productUrl": "https://perfectpitchchimes.com/collections/all-windchimes"
+      "id": "ultimate-courthaus62",
+      "series": "Ultimate Series",
+      "title": "Ultimate Series · 62\" Court Haus",
+      "subtitle": "Best Seller, Deep Toned",
+      "thumb": "assets/img/thumb-ultimate.jpg",
+      "file": "assets/audio/ultimate-62in-court-haus.mp3",
+      "productUrl": "https://perfectpitchchimes.com/products/ultimate-series-windchimes"
     }
   ],
   "spotlight": {
-    "title": "Hear All 38+ Real Chimes",
-    "subtitle": "Open our Interactive Sound Library & compare tones side by side",
+    "title": "Explore Our Full Sound Library",
+    "subtitle": "Hear and compare all 38+ chimes side by side",
     "url": "https://perfectpitchchimes.com/pages/wind-chime-sound-library",
-    "badge": "Start Here",
-    "icon": "assets/icons/ui-headphones.svg"
+    "icon": "assets/custom-icons/sound-library.png"
   },
   "featureCards": [
     {
       "title": "Deep-Tone Giants",
-      "subtitle": "44\"–84\" Cathedral Bass",
-      "badge": "Most Popular",
+      "subtitle": "44\"–84\" Bass Chimes",
       "image": "assets/img/card-deep-tone.jpg",
+      "position": "center 24%",
       "url": "https://perfectpitchchimes.com/collections/deep-tone-wind-chimes"
     },
     {
       "title": "Custom Engraving",
       "subtitle": "Memorials, Weddings & Gifts",
-      "badge": "Personalized",
       "image": "assets/img/card-engraving.jpg",
+      "position": "center top",
       "url": "https://perfectpitchchimes.com/collections/personalized-engraved-wind-chimes"
     }
   ],
   "links": [
     {
-      "title": "Memorial & Sympathy Tribute Chimes",
-      "subtitle": "A lasting sound of remembrance that outlives flowers",
+      "title": "Memorial & Sympathy Chimes",
+      "subtitle": "Thoughtful engraved tributes built to last a lifetime",
       "url": "https://perfectpitchchimes.com/collections/memorial-tribute-wind-chimes",
-      "badge": "",
-      "iconType": "mask",
-      "icon": "assets/icons/ui-heart.svg",
-      "accent": "copper"
+      "iconType": "custom",
+      "icon": "assets/custom-icons/memorial.png",
+      "accent": "emblem"
     },
     {
       "title": "Giant Bass Sound Test (44\"–84\")",
-      "subtitle": "Unedited outdoor buyer's guide of 5 flagship Amish chimes",
+      "subtitle": "Listen to five flagship models outdoors on YouTube",
       "url": "https://www.youtube.com/watch?v=hBm1Fv6mZYE",
-      "badge": "Watch",
       "iconType": "brand",
       "icon": "assets/icons/youtube.svg",
       "accent": "youtube"
     },
     {
-      "title": "Handcrafted Wind Chimes Under $100",
-      "subtitle": "Amish craftsmanship & precision tuning for any porch",
+      "title": "Handcrafted Chimes Under $100",
+      "subtitle": "Amish-made quality and tuning for any porch or patio",
       "url": "https://perfectpitchchimes.com/collections/windchimes-under-100",
-      "badge": "",
-      "iconType": "mask",
-      "icon": "assets/icons/ui-tag.svg",
-      "accent": "sky"
+      "iconType": "custom",
+      "icon": "assets/custom-icons/gifts-under-100.png",
+      "accent": "emblem"
     },
     {
       "title": "Customer Porch & Garden Gallery",
-      "subtitle": "Real installations & our Lifetime Warranty promise",
+      "subtitle": "Real homes, gardens, and our Lifetime Warranty",
       "url": "https://perfectpitchchimes.com/pages/wind-chime-inspiration-gallery",
-      "badge": "",
       "iconType": "thumb",
       "icon": "assets/img/thumb-sanctuary.jpg",
       "accent": "photo"
@@ -105,6 +104,6 @@
     { "name": "Pinterest", "handle": "@perfectpitchchimes", "url": "https://www.pinterest.com/perfectpitchchimes/", "key": "pinterest", "icon": "assets/icons/pinterest.svg" },
     { "name": "Facebook", "handle": "Perfect Pitch Chimes", "url": "https://www.facebook.com/perfectpitchchimes", "key": "facebook", "icon": "assets/icons/facebook.svg" },
     { "name": "X", "handle": "@AmishWindChimes", "url": "https://x.com/AmishWindChimes", "key": "x", "icon": "assets/icons/x.svg" },
-    { "name": "Bluesky", "handle": "@perfectpitchchimes", "url": "https://bsky.app/profile/perfectpitchchimes.bsky.social", "key": "bluesky", "icon": "assets/icons/bluesky.svg" }
+    { "name": "Bluesky", "handle": "@perfectpitchchimes.bsky.social", "url": "https://bsky.app/profile/perfectpitchchimes.bsky.social", "key": "bluesky", "icon": "assets/icons/bluesky.svg" }
   ]
 }
